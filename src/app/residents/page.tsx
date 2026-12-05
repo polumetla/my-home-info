@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { formatOutageLinkLabel, getUtilities } from "@/lib/utilities.server";
 
 export const metadata: Metadata = {
@@ -111,6 +112,11 @@ export default function ResidentsPage() {
         <p className="max-w-2xl text-ink-muted">
           Local utilities and provider links for Summit at Lake Travis. Prefer official sites for
           outages, billing, and account changes.
+        </p>
+        <p className="text-sm">
+          <Link href="/resident-documents" className="font-semibold text-accent-dark hover:underline">
+            Sign in for private resident documents
+          </Link>
         </p>
       </header>
 
